@@ -67,10 +67,11 @@ More information
 
 # Steps
 
-* User types the Tasks/Notes 
-* Click on "+" Add button to add them
+
+* User enters the Task/ Note
+* pressing "+" Add button to add them to the displaying list
 * Tasks will be added in the list with date 
-* Delete the task from the list by click on "Delete" button
+* Delete the task from the list by pressing on "Delete" button
 
 
 # Creating Mobile ToDo App
