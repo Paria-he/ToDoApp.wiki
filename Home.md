@@ -104,6 +104,11 @@ The following shows "TextInput" and "Add button"
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/screen1.png">
 
 
+Then map all the notes from note array is necessary to return the note component that we created, as well as delete method is added and the key of the note is passed as an argument.
+
+
+<img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/map.png">
+
 For deleting tasks:
 
 A button is needed to delete a task and there is a delete method. 
