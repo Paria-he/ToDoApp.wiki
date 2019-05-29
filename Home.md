@@ -84,14 +84,14 @@ In general, the StyleSheet API of React Native is used to create styles that hel
 
 In "Main.js", the inputText is needed to get the Note/Tasks and those will be added by a button that created with "TouchableOpacity", besides, the "ScrollView" is used to show all the notes.
 
-I have tried to test the Add button with "Alert".<br/>
+I have tried to test the Add button with "Alert".
 
 <img width="300" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/TestButton.png">
 
 
 In addition, a constructor and a state are needed that will hold a note list and note Text from the TextInput. In this part, I have spent a lot of time to know what is the following error!
 
-<img width="900" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
+<img width="900" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error.png">
 
 
 Next step, In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
