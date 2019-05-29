@@ -75,7 +75,7 @@ More information
 
 # Creating Mobile ToDo App
 
-First of all, a folder is created "components" that stores all the components that this folder contains "Main.js" and "Track.js" that will hold every note that we make. The important part is that import our Main component in App.js.
+First of all, a folder is created "components" that stores all the components that this folder contains "Main.js" and "Track.js" that will hold every note that we make. The important parts are import our Main component in "App.js", import Trak in "Main.js" as well.
 
 We need to import some components from React such as "TouchableOpacity, TextInput", ... 
 
@@ -92,3 +92,11 @@ In "Track.js", it is necessary to track which element has been changed so the ke
 
 >    `<Text style={styles.noteText}>{this.props.val.date}</Text>`
 
+
+The following shows "TextInput" and "Add button"
+
+<img width="300" hight= "500" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/screen1.png">
+
+For deleting tasks:
+
+A button is needed to delete a task and there is a delete method. 
