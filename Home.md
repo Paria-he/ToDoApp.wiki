@@ -12,7 +12,6 @@ Requirments:
 * [Steps](#Steps)
 * [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
 
-* [Openairinterface5g Structure](#Openairinterface5g-Structure)
 
 
 
@@ -130,6 +129,8 @@ Finally,
 
 A user can add a note and click on add button to add the note into the list with the current date, then if the user decides the note should be removed so it can be done by "Delete" button. 
 During implementing, I have faced some errors, the following images show some of them.
+
+* Some of the Errors
 
 <p align="left">
   <img width="300" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error1.png" alt="Error"/> 
