@@ -87,14 +87,14 @@ I have tried to test the Add button with "Alert".<br/>
 
 <img width="300" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/TestButton.png">
 
-<br/>
+
 In addition, a constructor and a state are needed that will hold a note list and note Text from the TextInput. In this part, I have spent a lot of time to know what is the following error!
-<br/>
+
 <img width="900" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
 
 
 Next step, In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
-<br/>
+
 
 > `<View key={this.props.keyval} style={styles.note}>`
 
@@ -128,8 +128,11 @@ A button is needed to delete a task and as it mentioned there is a delete method
 
 Finally,
 
-A user can add a note and click on add button to add the note into the list with the current date, then if the user decides the note should be removed so it can be done by "Delete" button. 
-During implementing, I have faced some errors, the following images show some of them.
+an app that User enters the todo item and adds the item to the displaying list by pressing “Add” button. 
+an app that User could delete the added item.
+
+A user can enter a note and press on add button to add the note into the displaying list with the current date, then the user can delete the added note by pressing the "Delete" button. 
+During implementing, I have faced some issues, the following images show some of them.
 
 * Some of the Errors
 
