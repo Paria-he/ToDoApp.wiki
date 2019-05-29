@@ -8,9 +8,8 @@ Requirments:
 * [Installing dependencies](#Installing-dependencies)
 * [Installing XCode and Editor](#Installing-XCode-and-Editor)
 * [Creating an application](#Creating-an-application)
+* [Debugging react-native code](#Debugging-react-native-code)
 
-
-* [Running OAISIM without S1](#Running-OAISIM-without-S1)
 
 * [New OpenAir LTE Emulation without S1](#New-OpenAir-LTE-Emulation-without-S1)
 * [Openairinterface5g Structure](#Openairinterface5g-Structure)
@@ -39,7 +38,7 @@ It is iOS Simulator that is required and should be installed as well as all the 
 
 * To install the Xcode Command Line Tools
 
-Go to the Locations panel in "Preferences" from the Xcode menu and install the tools by selecting the last version in the Command Line Tools dropdown.
+To making IOS simulator ready: Go to the Locations panel in "Preferences" from the Xcode menu and install the tools by selecting the last version in the Command Line Tools dropdown.
  
 An Atom editor also is installed.
 
@@ -52,3 +51,11 @@ An Atom editor also is installed.
 Go to the project directory
 
 > `react-native run-ios`
+
+# Debugging react-native code
+
+There are several ways to debug react-native code, As the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. as well as, React Native Debugger application can be used.
+
+By selecting  “debug JS Remotely” that a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
+
+
