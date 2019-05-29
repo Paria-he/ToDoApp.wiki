@@ -56,7 +56,8 @@ Go to the project directory
 
 There are several ways to debug react-native code, As the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. as well as, React Native Debugger application can be used.
 
-<img width="300" hight= "500" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
+<img width="300" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
+
 
 By selecting  “debug JS Remotely” that a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
 
@@ -83,6 +84,17 @@ In general, the StyleSheet API of React Native is used to create styles that hel
 
 Then in "Main.js", the inputText is needed to get the Note/Tasks and those will be added by a button that created with "TouchableOpacity" tag, besides, the "ScrollView" is used to show all the notes.
 
+In addition, a constructor and a state are needed that will hold a note list and note Text from the TextInput. In this part, I have spent a lot of time to know what is the following error!
+
+<img width="400" alt="constructor-Error" https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png>
+
+
+
+
+
+
+
+
 In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
 
 
@@ -95,7 +107,7 @@ In "Track.js", it is necessary to track which element has been changed so the ke
 
 The following shows "TextInput" and "Add button"
 
-<img width="300" hight= "500" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/screen1.png">
+<img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/screen1.png">
 
 For deleting tasks:
 
