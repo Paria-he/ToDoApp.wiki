@@ -64,6 +64,7 @@ More information
 
 > https://github.com/jhen0409/react-native-debugger
 
+
 # Steps
 
 * User types the Tasks/Notes 
@@ -72,7 +73,7 @@ More information
 * Delete the task from the list by click on "Delete" button
 
 
-#Creating Mobile ToDo App
+# Creating Mobile ToDo App
 
 First of all, a folder is created "components" that stores all the components that this folder contains "Main.js" and "Track.js" that will hold every note that we make. The important part is that import our Main component in App.js.
 
@@ -84,7 +85,10 @@ Then in "Main.js", the inputText is needed to get the Note/Tasks and those will 
 
 In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
 
+
 > `<View key={this.props.keyval} style={styles.note}>`
+
 >    `<Text style={styles.noteText}>{this.props.val.note}</Text>`
+
 >    `<Text style={styles.noteText}>{this.props.val.date}</Text>`
 
