@@ -104,7 +104,8 @@ Next step, In "Track.js", it is necessary to track which element has been change
 >    `<Text style={styles.noteText}>{this.props.val.date}</Text>`
 
 
-The following shows "TextInput" and "Add button"
+The following image shows "TextInput" and "Add button".
+
 
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/screen1.png">
 
