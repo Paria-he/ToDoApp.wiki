@@ -84,6 +84,11 @@ In general, the StyleSheet API of React Native is used to create styles that hel
 
 Then in "Main.js", the inputText is needed to get the Note/Tasks and those will be added by a button that created with "TouchableOpacity" tag, besides, the "ScrollView" is used to show all the notes.
 
+I have tried to test the Add button with "Alert".
+
+<img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/TestButton.png">
+
+
 In addition, a constructor and a state are needed that will hold a note list and note Text from the TextInput. In this part, I have spent a lot of time to know what is the following error!
 
 <img width="700" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
@@ -106,9 +111,12 @@ The following shows "TextInput" and "Add button"
 
 Then map all the notes from note array is necessary to return the note component that we created, as well as delete method is added and the key of the note is passed as an argument.
 
-
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/map.png">
 
-For deleting tasks:
 
-A button is needed to delete a task and there is a delete method. 
+To Delete tasks:
+
+A button is needed to delete a task and as it mentioned there is a delete method. 
+
+<img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen2.png">
+
