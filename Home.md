@@ -125,3 +125,12 @@ A button is needed to delete a task and as it mentioned there is a delete method
 
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png">
 
+
+Finally,
+
+A user can add a note and click on add button to add the note into the list with the current date, then if the user decides the note should be removed so it can be done by "Delete" button. 
+During implementing, I have faced some errors, the following images show some of them.
+
+<img width="400" ![alt-text-1](src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png"> "title-1") ![alt-text-2](src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png"> "title-2") >
+
+
