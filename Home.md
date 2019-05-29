@@ -132,8 +132,8 @@ A user can add a note and click on add button to add the note into the list with
 During implementing, I have faced some errors, the following images show some of them.
 
 <p align="middle">
-  <img width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png" alt="Error"/> 
-  <img width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png" alt=Error"/>
+  <img width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error2.png" alt="Error"/> 
+  <img width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png" alt=Error"/>
 <p>
 
 
