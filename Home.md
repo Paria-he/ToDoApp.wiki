@@ -33,11 +33,11 @@ To watch changes in the filesystem. It is highly recommended for better performa
 
 # Installing XCode and Editor
 
-It is iOS Simulator that is required and should be installed as well as all the necessary tools that necessary to build the iOS application.
+XCode that is iOS Simulator should be installed, and also some necessary tools are required to build the iOS application.
 
 * To install the Xcode Command Line Tools
 
-To making IOS simulator ready: Go to the Locations panel in "Preferences" from the Xcode menu and install the tools by selecting the last version in the Command Line Tools dropdown.
+To make IOS simulator ready: Go to the Locations panel in "Preferences" from the Xcode menu and install the tools by selecting the last version in the Command Line Tools dropdown.
  
 An Atom editor also is installed.
 
@@ -53,12 +53,12 @@ Go to the project directory
 
 # Debugging react-native code
 
-There are several ways to debug react-native code, As the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. as well as, React Native Debugger application can be used.
+There are several ways to debug react-native code, as the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. Moreover, React Native Debugger application can be used.
 
 <img width="300" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
 
 
-By selecting  “debug JS Remotely” that a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
+By selecting  “debug JS Remotely”, a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
 
 More information
 
@@ -68,21 +68,21 @@ More information
 # Steps
 
 
-* User enters the Task/ Note
-* pressing "+" Add button to add them to the displaying list
-* Tasks will be added in the list with date 
-* Delete the task from the list by pressing on "Delete" button
+* User enters the Task/ Note.
+* pressing "+" Add button to add them to the displaying list.
+* Tasks will be added in the list with date.
+* Delete the task from the list by pressing on "Delete" button.
 
 
 # Creating Mobile ToDo App
 
-First of all, a folder is created "components" that stores all the components that this folder contains "Main.js" and "Track.js" that will hold every note that we make. The important parts are import our Main component in "App.js", import Trak in "Main.js" as well.
+First of all, the "components" folder is created that stores all the components, This folder contains "Main.js" and "Track.js" that'Track' will hold every note that we make. The important parts are to import our Main component in "App.js", import Trak in "Main.js" as well.
 
-We need to import some components from React such as "TouchableOpacity, TextInput", ... 
+Moreover, some components are needed to import from React such as "TouchableOpacity, TextInput", ... 
 
 In general, the StyleSheet API of React Native is used to create styles that help to make an awesome app. besides, Material-U React UI component libraries can be used.
 
-Then in "Main.js", the inputText is needed to get the Note/Tasks and those will be added by a button that created with "TouchableOpacity" tag, besides, the "ScrollView" is used to show all the notes.
+In "Main.js", the inputText is needed to get the Note/Tasks and those will be added by a button that created with "TouchableOpacity", besides, the "ScrollView" is used to show all the notes.
 
 I have tried to test the Add button with "Alert".<br/>
 
@@ -110,14 +110,14 @@ The following image shows "TextInput" and "Add button".
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/screen1.png">
 
 
-Then map all the notes from note array is necessary to return the note component that we created, as well as delete method is added and the key of the note is passed as an argument.
+Then map all the notes from note-array is necessary to return the Track component that we created, as well as delete method is added and the key of the note is passed as an argument.
 
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/map.png">
 
 
 * To Delete tasks:
 
-A button is needed to delete a task and as it mentioned there is a delete method. 
+A button is needed to delete a task by using the delete method. 
 
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen2.png">
 
@@ -128,9 +128,6 @@ A button is needed to delete a task and as it mentioned there is a delete method
 
 
 Finally,
-
-an app that User enters the todo item and adds the item to the displaying list by pressing “Add” button. 
-an app that User could delete the added item.
 
 A user can enter a note and press on add button to add the note into the displaying list with the current date, then the user can delete the added note by pressing the "Delete" button. 
 During implementing, I have faced some issues, the following images show some of them.
