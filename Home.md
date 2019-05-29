@@ -131,6 +131,6 @@ Finally,
 A user can add a note and click on add button to add the note into the list with the current date, then if the user decides the note should be removed so it can be done by "Delete" button. 
 During implementing, I have faced some errors, the following images show some of them.
 
-<img align="left" width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png" alt="Made with Angular"/> <img align="right" width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png" alt="Made with Bootstrap"/>
+<img width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png" alt="Error"/> <img width="400" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png" alt=Error"/>
 
 
