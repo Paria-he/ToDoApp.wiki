@@ -91,7 +91,7 @@ I have tried to test the Add button with "Alert".
 
 In addition, a constructor and a state are needed that will hold a note list and note Text from the TextInput. In this part, I have spent a lot of time to know what is the following error!
 
-<img width="700" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
+<img width="900" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
 
 
 Next step, In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
@@ -114,9 +114,14 @@ Then map all the notes from note array is necessary to return the note component
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/map.png">
 
 
-To Delete tasks:
+* To Delete tasks:
 
 A button is needed to delete a task and as it mentioned there is a delete method. 
 
 <img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen2.png">
+
+
+* After Delete some notes 
+
+<img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Screen3.png">
 
