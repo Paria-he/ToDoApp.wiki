@@ -9,9 +9,8 @@ Requirments:
 * [Installing XCode and Editor](#Installing-XCode-and-Editor)
 * [Creating an application](#Creating-an-application)
 * [Debugging react-native code](#Debugging-react-native-code)
+* [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
 
-
-* [New OpenAir LTE Emulation without S1](#New-OpenAir-LTE-Emulation-without-S1)
 * [Openairinterface5g Structure](#Openairinterface5g-Structure)
 
 
@@ -56,11 +55,26 @@ Go to the project directory
 
 There are several ways to debug react-native code, As the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. as well as, React Native Debugger application can be used.
 
-<img width="200" hight= "400" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
+<img width="300" hight= "500" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
 
 By selecting  “debug JS Remotely” that a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
 
+More information
+
 > https://github.com/jhen0409/react-native-debugger
 
+#Creating Mobile ToDo App
+First of all, a folder is created "components" that stores all the components that this folder contains "Main.js" and "Track.js" that will hold every note that we make. The important part is that import our Main component in App.js.
 
+We need to import some components from React such as "TouchableOpacity, TextInput", ... 
+
+In general, the StyleSheet API of React Native is used to create styles that help to make an awesome app. besides, Material-U React UI component libraries can be used.
+
+Then in "Main.js", the inputText is needed to get the Note/Tasks and those will be added by a button that created with "TouchableOpacity" tag, besides, the "ScrollView" is used to show all the notes.
+
+In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
+
+> `<View key={this.props.keyval} style={styles.note}>
+     <Text style={styles.noteText}>{this.props.val.note}</Text>
+     <Text style={styles.noteText}>{this.props.val.date}</Text>`
 
