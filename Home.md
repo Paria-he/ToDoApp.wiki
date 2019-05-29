@@ -112,7 +112,7 @@ The following image shows "TextInput" and "Add button".
 
 Then map all the notes from note-array is necessary to return the Track component that we created, as well as delete method is added and the key of the note is passed as an argument.
 
-<img width="400" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/map.png">
+<img width="600" alt="Screen1" src="https://github.com/Paria-he/ToDoApp/blob/master/img/map.png">
 
 
 * To Delete tasks:
