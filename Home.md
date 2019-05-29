@@ -76,7 +76,7 @@ More information
 
 # Creating Mobile ToDo App
 
-First of all, the "components" folder is created that stores all the components, This folder contains "Main.js" and "Track.js" that'Track' will hold every note that we make. The important parts are to import our Main component in "App.js", import Trak in "Main.js" as well.
+First of all, the "components" folder is created that stores all the components, This folder contains "Main.js" and "Track.js", 'Track' will hold every note that we make. The important parts are to import our Main component in "App.js", import Trak in "Main.js" as well.
 
 Moreover, some components are needed to import from React such as "TouchableOpacity, TextInput", ... 
 
