@@ -56,10 +56,11 @@ Go to the project directory
 
 There are several ways to debug react-native code, As the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. as well as, React Native Debugger application can be used.
 
+<img width="200" hight= "400" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
+
 By selecting  “debug JS Remotely” that a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
 
 > https://github.com/jhen0409/react-native-debugger
 
-<img width="200" hight= "400" alt="Debugging" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Debugging.png">
 
 
