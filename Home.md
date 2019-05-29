@@ -60,6 +60,6 @@ By selecting  “debug JS Remotely” that a new tab will open in the chrome at 
 
 > https://github.com/jhen0409/react-native-debugger
 
-
+<img width="1065" alt="Debugging" src="img/Debugging.png">
 
 
