@@ -58,6 +58,8 @@ There are several ways to debug react-native code, As the following image shows 
 
 By selecting  “debug JS Remotely” that a new tab will open in the chrome at "http://localhost:8081/debugger-ui".
 
-> `https://github.com/jhen0409/react-native-debugger`
+> https://github.com/jhen0409/react-native-debugger
+
+
 
 
