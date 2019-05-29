@@ -86,7 +86,7 @@ Then in "Main.js", the inputText is needed to get the Note/Tasks and those will 
 
 In addition, a constructor and a state are needed that will hold a note list and note Text from the TextInput. In this part, I have spent a lot of time to know what is the following error!
 
-<img width="400" alt="constructor-Error"src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
+<img width="400" alt="constructor-Error" src="https://github.com/Paria-he/ToDoApp/blob/master/img/Error3.png">
 
 
 Next step, In "Track.js", it is necessary to track which element has been changed so the key attribute is used in the "View" tag that will be passed down from the parent(Main.js) with props.
