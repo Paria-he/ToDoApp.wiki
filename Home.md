@@ -6,7 +6,6 @@ Get started and build a mobile ToDo application with React Native.it is a mobile
 Requirments:
 
 * [Installing dependencies](#Installing-dependencies)
-* [Installing XCode and Editor](#Installing-XCode-and-Editor)
 * [Creating an application](#Creating-an-application)
 * [Debugging react-native code](#Debugging-react-native-code)
 * [Steps](#Steps)
@@ -35,13 +34,8 @@ To watch changes in the filesystem. It is highly recommended for better performa
 
 XCode that is iOS Simulator should be installed, and also some necessary tools are required to build the iOS application.
 
-* To install the Xcode Command Line Tools
-
-To make IOS simulator ready: Go to the Locations panel in "Preferences" from the Xcode menu and install the tools by selecting the last version in the Command Line Tools dropdown.
- 
-An Atom editor also is installed.
-
 # Creating an application
+
 
 > `react-native init "Name of your project"`
 
