@@ -17,10 +17,6 @@ Requirments:
 # Installing dependencies
 Node, Watchman, the React Native command line interface should be installed.
 
-* To install Node
-
-> `brew install node`
-
 * To install atom-typescript
 
 > `apm install atom-typescript`
@@ -29,20 +25,20 @@ Node, Watchman, the React Native command line interface should be installed.
 
 * To install the React Native CLI
 
-> `npm install -g react-native-cli`
+> `n`
 
 
 
 # Creating an application
-The aim is to create a ReactJS project with TypeScript support.
+The aim is to create a ReactJS project with TypeScript support. 
 
 According to this link " https://github.com/facebook/create-react-app " we setup react project with Create React App.
 
 * Install the latest create-react-app
 > `npm i -g create-react-app`
 
-* Create a react project
-> `npx create-react-app "Name of your project"`
+* Create React apps (with Typescript) with no build configuration.
+> `npx create-react-app "Name of your project" --scripts-version=react-scripts-ts`
 
 * Run your created project
 
@@ -52,6 +48,41 @@ Go to the project directory
 
 Runs the app in development mode.
 Open http://localhost:3000 to view it in the browser.
+
+
+* To expose the configuration files
+> ` npm run eject `
+
+
+* Adding TypeScript and babel
+
+> `npm install --save-dev typescript @babel/core @babel/cli @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/preset-env @babel/preset-typescript @babel/plugin-proposal-numeric-separator
+`
+
+
+Install babel loader
+> `npm install --save-dev @babel/preset-typescript @babel/preset-env @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread
+`
+> ` touch .babelrc `
+> `{
+    "presets": [
+        "@babel/env",
+        "@babel/preset-typescript"
+    ],
+    "plugins": [
+        "@babel/proposal-class-properties",
+        "@babel/proposal-object-rest-spread"
+    ]
+}`
+
+
+
+* To expose the configuration files.
+> `npm run eject`
+
+
+
+
 
 
 
