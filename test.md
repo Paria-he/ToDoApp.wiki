@@ -44,21 +44,27 @@ Go to the project directory
 
 Runs the app in development mode.
 Open http://localhost:3000 to view it in the browser.
-
+> `npm install -g typescript --save`
 
 * To expose the configuration files
 > ` npm run eject `
 * Error with run “npm run eject”
 > ` npm uninstall react-scripts `
+
 > ` npm install react-scripts-cssmodules `
+
 > ` git init `
+
 > ` git add . `
+s
 > ` git commit -am "ejecting" `
 
 * Add TypeScript to Babel
 
 > `npm install --save-dev @babel/core @babel/preset-env @babel/cli`
+
 > `npm install --save-dev babel-loader`
+
 > `npm install --save-dev @babel/preset-typescript @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/preset-react`
 
 > ` touch .babelrc `
