@@ -15,7 +15,9 @@ Requirments:
 
 
 # Installing dependencies
-Node, Watchman, the React Native command line interface should be installed.
+* To install Node
+
+> `brew install node`
 
 * To install atom-typescript
 
@@ -57,27 +59,21 @@ Open http://localhost:3000 to view it in the browser.
 * Adding TypeScript and babel
 
 > `npm install --save-dev typescript @babel/core @babel/cli @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/preset-env @babel/preset-typescript @babel/plugin-proposal-numeric-separator
-`
+@babel/preset-react`
 > ` touch .babelrc `
 > `{
-    "presets": [
-        "@babel/env",
-        "@babel/preset-typescript"
-    ],
-    "plugins": [
-        "@babel/proposal-class-properties",
-        "@babel/proposal-object-rest-spread"
-    ]
+  "presets": [
+    "@babel/preset-env",
+    "@babel/preset-react"
+  ]
 }`
-
-
 
 * To expose the configuration files.
 > `npm run eject`
 
 
 
-
+* Setting up Jest for TypeScript
 
 
 
