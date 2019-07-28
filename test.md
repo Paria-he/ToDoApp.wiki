@@ -6,7 +6,7 @@ Get started and build a mobile ToDo application with React Native.it is a mobile
 Requirments:
 
 * [Installing dependencies and Creating an application](#Installing-dependencies-and-Creating-an-application)
-* [Runs the app in development mode](#Runs-the-app-in-development-mode.)
+* [Start Coding](#Start-Coding.)
 * [Steps](#Steps)
 * [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
 
@@ -92,16 +92,25 @@ Edit .babelrc
 
 > `npm install @types/jest  --save `
 
-For cate calculation
+For date calculation
 > `npm install --save moment `
 
-Download from the following link 
+# Start Coding
+
+Download library from the following link 
 https://fontawesome.com/download
 
 After downloading the file, create 'css' folder and then copy the file in that directory 
 > `/"Name of your project"/public/css/fontawesome `
  
-# Start Coding
+The next step is to add the following link to the 'index.html' file in the public folder. 
+> `<link rel='stylesheet' href="css/fontawesome/css/fontawesome.min.css ">`
+Finally, In inspect> Network tab in the browser to see fontawesome is loaded correctly.
+###IMG
+
+
+
+
 
 
 
