@@ -37,6 +37,7 @@ According to this link " https://github.com/facebook/create-react-app " we setup
 > `npx create-react-app "Name of your project" --scripts-version=react-scripts-ts`
 npx create-react-app ts-react-picker-app --scripts-version=react-scripts-ts
 * Run your created project
+> `npm init -y`
 
 Go to the project directory
 > `npm start`
@@ -54,12 +55,14 @@ Open http://localhost:3000 to view it in the browser.
 > ` git add . `
 > ` git commit -am "ejecting" `
 
+* Add TypeScript to Babel
 
-* Adding TypeScript and babel
+> `npm install --save-dev @babel/core @babel/preset-env`
+> `npm install --save-dev babel-loader`
+> `npm install --save-dev @babel/preset-typescript @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/preset-react`
 
-> `npm install --save-dev typescript @babel/core @babel/cli @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/preset-env @babel/preset-typescript @babel/plugin-proposal-numeric-separator
-@babel/preset-react`
 > ` touch .babelrc `
+Edit .babelrc
 > `{
   "presets": [
     "@babel/preset-env",
@@ -67,14 +70,20 @@ Open http://localhost:3000 to view it in the browser.
   ]
 }`
 
-
-* To expose the configuration files.
-> `npm run eject`
-
-
-
 * Setting up Jest for TypeScript
 > `npm install --save-dev jest`
+
+* Install the Jest command-line interface (Jest CLI)
+> `npm install --save-dev jest-cli`
+* Change package.json file
+
+* Check, if they are not install, do it 
+> `npm install @types/react --save `
+> `npm install @types/node --save `
+> `npm install @types/react-dom  --save `
+> `npm install @types/jest  --save `
+
+
 
 
 # Debugging react-native code
