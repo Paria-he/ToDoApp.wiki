@@ -84,15 +84,26 @@ Edit .babelrc
 * Change package.json file
 
 * Check, if they are not install, do it 
-> `npm install @types/react --save `
+> `npm install @types/react @types/node @types/react-dom @types/jest --save `
+
 > `npm install @types/node --save `
+
 > `npm install @types/react-dom  --save `
+
 > `npm install @types/jest  --save `
 
 For cate calculation
-npm install --save moment
+> `npm install --save moment `
 
-# Debugging react-native code
+Download from the following link 
+https://fontawesome.com/download
+
+After downloading the file, create 'css' folder and then copy the file in that directory 
+> `/"Name of your project"/public/css/fontawesome `
+ 
+# Start Coding
+
+
 
 There are several ways to debug react-native code, as the following image shows you can choose "enabling live reload" or “debug JS Remotely” from the developer menu. Moreover, React Native Debugger application can be used.
 
