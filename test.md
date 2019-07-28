@@ -7,8 +7,7 @@ Requirments:
 
 * [Installing dependencies and Creating an application](#Installing-dependencies-and-Creating-an-application)
 * [Start Coding](#Start-Coding.)
-* [Steps](#Steps)
-* [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
+
 
 
 
