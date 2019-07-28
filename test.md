@@ -57,7 +57,7 @@ Open http://localhost:3000 to view it in the browser.
 
 * Add TypeScript to Babel
 
-> `npm install --save-dev @babel/core @babel/preset-env`
+> `npm install --save-dev @babel/core @babel/preset-env @babel/cli`
 > `npm install --save-dev babel-loader`
 > `npm install --save-dev @babel/preset-typescript @babel/plugin-proposal-class-properties @babel/plugin-proposal-object-rest-spread @babel/preset-react`
 
@@ -83,8 +83,8 @@ Edit .babelrc
 > `npm install @types/react-dom  --save `
 > `npm install @types/jest  --save `
 
-
-
+For cate calculation
+npm install --save moment
 
 # Debugging react-native code
 
