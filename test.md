@@ -5,8 +5,7 @@ Get started and build a mobile ToDo application with React Native.it is a mobile
 
 Requirments:
 
-* [Installing dependencies](#Installing-dependencies)
-* [Creating an application](#Creating-an-application)
+* [Installing dependencies and Creating an application](#Installing-dependencies-and-Creating-an-application)
 * [Runs the app in development mode](#Runs-the-app-in-development-mode.)
 * [Steps](#Steps)
 * [Creating Mobile ToDo App](#Creating-Mobile-ToDo-App)
@@ -14,7 +13,7 @@ Requirments:
 
 
 
-# Installing dependencies
+# Installing dependencies and Creating an application
 * To install Node
 
 > `brew install node`
@@ -23,29 +22,23 @@ Requirments:
 
 > `apm install atom-typescript`
 
-
-
-* To install the React Native CLI
-
-> `n`
-
-
-
-# Creating an application
+* For Creating an application
 The aim is to create a ReactJS project with TypeScript support. 
 
+There are two ways to create react app.
+1 . Creating React apps (without Typescript) and then adding TypeScript support to a create-react-app project.
 According to this link " https://github.com/facebook/create-react-app " we setup react project with Create React App.
+2. Creating React apps (with Typescript) that is published 10 months ago. more information is in the link "https://www.npmjs.com/package/react-scripts-ts".
 
 * Install the latest create-react-app
 > `npm i -g create-react-app`
 
 * Create React apps (with Typescript) with no build configuration.
 > `npx create-react-app "Name of your project" --scripts-version=react-scripts-ts`
-
+npx create-react-app ts-react-picker-app --scripts-version=react-scripts-ts
 * Run your created project
 
 Go to the project directory
-
 > `npm start`
 
 Runs the app in development mode.
@@ -54,6 +47,12 @@ Open http://localhost:3000 to view it in the browser.
 
 * To expose the configuration files
 > ` npm run eject `
+* Error with run “npm run eject”
+> ` npm uninstall react-scripts `
+> ` npm install react-scripts-cssmodules `
+> ` git init `
+> ` git add . `
+> ` git commit -am "ejecting" `
 
 
 * Adding TypeScript and babel
@@ -68,13 +67,14 @@ Open http://localhost:3000 to view it in the browser.
   ]
 }`
 
+
 * To expose the configuration files.
 > `npm run eject`
 
 
 
 * Setting up Jest for TypeScript
-
+> `npm install --save-dev jest`
 
 
 # Debugging react-native code
